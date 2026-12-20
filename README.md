@@ -10,6 +10,7 @@ My accepted LeetCode solutions for coding interview practice.
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0704-binary-search) |
 ## Math
 |  |
 | ------- |
@@ -28,6 +29,7 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
