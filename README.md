@@ -8,6 +8,7 @@ My accepted LeetCode solutions for coding interview practice.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -26,6 +27,7 @@ My accepted LeetCode solutions for coding interview practice.
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -41,6 +43,7 @@ My accepted LeetCode solutions for coding interview practice.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 ## String
 |  |
@@ -50,4 +53,16 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0796-rotate-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
