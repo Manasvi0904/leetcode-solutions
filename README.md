@@ -14,6 +14,7 @@ My accepted LeetCode solutions for coding interview practice.
 | [0283-move-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0704-binary-search) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Manasvi0904/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -24,6 +25,7 @@ My accepted LeetCode solutions for coding interview practice.
 | ------- |
 | [0189-rotate-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Manasvi0904/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -65,4 +67,8 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Manasvi0904/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
