@@ -9,6 +9,7 @@ My accepted LeetCode solutions for coding interview practice.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
@@ -31,6 +32,7 @@ My accepted LeetCode solutions for coding interview practice.
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 ## Binary Search
@@ -77,4 +79,5 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
