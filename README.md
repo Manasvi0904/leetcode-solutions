@@ -8,6 +8,7 @@ My accepted LeetCode solutions for coding interview practice.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0169-majority-element](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
@@ -18,6 +19,7 @@ My accepted LeetCode solutions for coding interview practice.
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
 ## Two Pointers
@@ -71,4 +73,8 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manasvi0904/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
