@@ -42,4 +42,12 @@ My accepted LeetCode solutions for coding interview practice.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0268-missing-number) |
+## String
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0796-rotate-string) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Manasvi0904/leetcode-solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
